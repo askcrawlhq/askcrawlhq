@@ -157,10 +157,12 @@ Runs as it is, no account needed: the demo key returns saved real answers. 不�
 | Node.js | [askcrawl-node](https://github.com/askcrawlhq/askcrawl-node) |
 | Command line / 命令行 | `askcrawl ask "best crm for small business" --engine chatgpt.web` (in both packages) |
 | AI assistants (MCP) / AI 助手 | `https://api.askcrawl.com/mcp` · [setup](https://www.askcrawl.com/docs/mcp/) · [中文](https://www.askcrawl.com/zh/docs/mcp/) |
-| OpenAI SDK, LangChain | Base URL `https://api.askcrawl.com/v1` · [docs](https://www.askcrawl.com/docs/openai-compatible/) |
+| LangChain | [langchain-askcrawl](https://github.com/askcrawlhq/langchain-askcrawl): an agent tool and a document loader · `pip install langchain-askcrawl` |
+| Dify | [Plugin](https://github.com/askcrawlhq/dify-plugin-askcrawl) with a ready-made brand check workflow · 插件，附一个现成的品牌检查工作流 |
+| OpenAI SDK | Base URL `https://api.askcrawl.com/v1` · [docs](https://www.askcrawl.com/docs/openai-compatible/) |
 | n8n | [Community node](https://github.com/askcrawlhq/n8n-nodes-askcrawl) · [workflow template](https://github.com/askcrawlhq/examples/tree/main/n8n) |
 | Apify | [Actor](https://apify.com/askcrawl/askcrawl-ai-answers) |
-| Dify, LangChain, curl, Postman | [examples](https://github.com/askcrawlhq/examples) |
+| curl, Postman | [examples](https://github.com/askcrawlhq/examples) |
 | REST API | [Docs](https://www.askcrawl.com/docs/) · [中文文档](https://www.askcrawl.com/zh/docs/) · [OpenAPI](https://www.askcrawl.com/openapi.json) |
 
 Operated by Aurevant LLC. Not affiliated with the AI platforms. support@askcrawl.com
