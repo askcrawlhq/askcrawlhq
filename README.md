@@ -146,8 +146,8 @@ Runs as it is, no account needed: the demo key returns saved real answers. 不�
 |---|---|
 | [askcrawl](https://github.com/askcrawlhq/askcrawl) | How-to pages: one question per page, with code that runs, plus a page for each of the 46 platforms · 一问一页的教程和 46 个入口的用法 |
 | [ai-visibility-tracker](https://github.com/askcrawlhq/ai-visibility-tracker) | Track your brand across AIs: one command, a report you can open offline, weekly runs on GitHub Actions. Also checks a report an agency gave you. `npx ai-visibility-tracker demo` · 自己搭 GEO 监测：一条命令出报告，每周自动跑，还能核对服务商给的报告 |
-| [ai-answer-source-overlap](https://github.com/askcrawlhq/ai-answer-source-overlap) | Data: 2,401 answers. Do AI engines cite the same pages? Two engines share 3.9% · 数据：各家 AI 引用的网页重合多少 |
-| [doubao-app-vs-api](https://github.com/askcrawlhq/doubao-app-vs-api) | Data: 150 answers. The Doubao app and its official API name different sources and brands · 数据：豆包 App 和官方接口的回答差多少，附换成自己的题重做的脚本 |
+| [ai-answer-source-overlap](https://github.com/askcrawlhq/ai-answer-source-overlap) | Data: 2,401 answers. Do AI engines cite the same pages? Two engines share 3.9% · 数据：各家 AI 引用的网页重合多少 · [Hugging Face](https://huggingface.co/datasets/askcrawl/ai-answer-source-overlap) |
+| [doubao-app-vs-api](https://github.com/askcrawlhq/doubao-app-vs-api) | Data: 150 answers. The Doubao app and its official API name different sources and brands · 数据：豆包 App 和官方接口的回答差多少，附换成自己的题重做的脚本 · [Hugging Face](https://huggingface.co/datasets/askcrawl/doubao-app-vs-api) |
 
 ### Pick your way in / 怎么接
 
@@ -157,6 +157,7 @@ Runs as it is, no account needed: the demo key returns saved real answers. 不�
 | Node.js | [askcrawl-node](https://github.com/askcrawlhq/askcrawl-node) |
 | Command line / 命令行 | `askcrawl ask "best crm for small business" --engine chatgpt.web` (in both packages) |
 | AI assistants (MCP) / AI 助手 | `https://api.askcrawl.com/mcp` · [setup](https://www.askcrawl.com/docs/mcp/) · [中文](https://www.askcrawl.com/zh/docs/mcp/) |
+| Claude Code, Codex, Cursor | [Plugin](https://github.com/askcrawlhq/askcrawl-plugin) with four skills: `/plugin marketplace add askcrawlhq/askcrawl-plugin` · 插件，装好直接问“AI 推不推荐我们” |
 | LangChain | [langchain-askcrawl](https://github.com/askcrawlhq/langchain-askcrawl): an agent tool and a document loader · `pip install langchain-askcrawl` |
 | Dify | [Plugin](https://github.com/askcrawlhq/dify-plugin-askcrawl) with a ready-made brand check workflow · 插件，附一个现成的品牌检查工作流 |
 | OpenAI SDK | Base URL `https://api.askcrawl.com/v1` · [docs](https://www.askcrawl.com/docs/openai-compatible/) |
