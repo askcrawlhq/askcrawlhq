@@ -1,8 +1,8 @@
 ## AskCrawl: real AI answers as JSON
 
-**Ask ChatGPT, Perplexity, Gemini, Google AI Overviews, Doubao (豆包), DeepSeek and more on their websites, mobile apps and official APIs, and get the answer text, sources, searches and product cards back as JSON, priced per answer.**
+**Ask ChatGPT, Perplexity, Gemini, Google AI Overviews, Doubao (豆包), DeepSeek and more on their websites, mobile apps and official APIs (46 surfaces), and get the answer text, sources (`cited` vs `found`), searches, product cards, full-page screenshots (23 surfaces, 21 conditional), platform share links (19 surfaces) and 12-month SHA-256 evidence back as JSON, priced per answer.**
 
-**在 ChatGPT、豆包、DeepSeek、元宝、千问、Perplexity 等平台的网页、手机 App 和官方接口里提问，拿回回答原文、引用来源、检索词和商品卡（JSON），按条付费。**
+**在 ChatGPT、豆包、DeepSeek、元宝、千问、Kimi、文心、Perplexity 等 46 个平台的网页、手机 App 和官方接口里提问，拿回回答原文、引用来源（区分用进回答和只搜到）、检索词、商品卡、整屏截图（23 端，21 端支持提到才截）和平台官方分享链接（19 端），支持国内 31 省与最高 241 国出口，同一个 Key 同时提供社媒搜索与被引原文详情接口，按条付费。**
 
 ```bash
 pip install askcrawl   # or: npm install askcrawl
@@ -153,12 +153,12 @@ Runs as it is, no account needed: the demo key returns saved real answers. 不�
 
 | | |
 |---|---|
-| Python | [askcrawl-python](https://github.com/askcrawlhq/askcrawl-python) |
-| Node.js | [askcrawl-node](https://github.com/askcrawlhq/askcrawl-node) |
+| Python | [askcrawl-python](https://github.com/askcrawlhq/askcrawl-python) · [PyPI (`askcrawl`)](https://pypi.org/project/askcrawl/) |
+| Node.js | [askcrawl-node](https://github.com/askcrawlhq/askcrawl-node) · [npm (`askcrawl`)](https://www.npmjs.com/package/askcrawl) |
 | Command line / 命令行 | `askcrawl ask "best crm for small business" --engine chatgpt.web` (in both packages) |
-| AI assistants (MCP) / AI 助手 | `https://api.askcrawl.com/mcp` · [setup](https://www.askcrawl.com/docs/mcp/) · [中文](https://www.askcrawl.com/zh/docs/mcp/) |
+| AI assistants (MCP) / AI 助手 | `https://api.askcrawl.com/mcp` · [askcrawl-mcp](https://github.com/askcrawlhq/askcrawl-mcp) ([PyPI](https://pypi.org/project/askcrawl-mcp/) · [npm](https://www.npmjs.com/package/askcrawl-mcp)) · [setup](https://www.askcrawl.com/docs/mcp/) · [中文](https://www.askcrawl.com/zh/docs/mcp/) |
 | Claude Code, Codex, Cursor | [Plugin](https://github.com/askcrawlhq/askcrawl-plugin) with four skills: `/plugin marketplace add askcrawlhq/askcrawl-plugin` · 插件，装好直接问“AI 推不推荐我们” |
-| LangChain | [langchain-askcrawl](https://github.com/askcrawlhq/langchain-askcrawl): an agent tool and a document loader · `pip install langchain-askcrawl` |
+| LangChain | [langchain-askcrawl](https://github.com/askcrawlhq/langchain-askcrawl) ([PyPI](https://pypi.org/project/langchain-askcrawl/)): an agent tool and a document loader · `pip install langchain-askcrawl` |
 | Dify | [Plugin in the Dify Marketplace](https://marketplace.dify.ai/plugin/askcrawl/askcrawl), with a [ready-made brand check workflow](https://github.com/askcrawlhq/dify-plugin-askcrawl) · Dify 市场里的插件，附一个现成的品牌检查工作流 |
 | OpenAI SDK | Base URL `https://api.askcrawl.com/v1` · [docs](https://www.askcrawl.com/docs/openai-compatible/) |
 | n8n | [Community node](https://github.com/askcrawlhq/n8n-nodes-askcrawl) · [workflow template](https://github.com/askcrawlhq/examples/tree/main/n8n) |
