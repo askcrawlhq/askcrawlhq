@@ -161,6 +161,7 @@ Runs as it is, no account needed: the demo key returns saved real answers. 不�
 | Command line / 命令行 | `askcrawl ask "best crm for small business" --engine chatgpt.web` (in both packages) |
 | AI assistants (MCP) / AI 助手 | `https://api.askcrawl.com/mcp` · [askcrawl-mcp](https://github.com/askcrawlhq/askcrawl-mcp) ([npm](https://www.npmjs.com/package/askcrawl-mcp)) · [setup](https://www.askcrawl.com/docs/mcp/) · [中文](https://www.askcrawl.com/zh/docs/mcp/) |
 | Claude Code, Codex, Cursor | [Plugin](https://github.com/askcrawlhq/askcrawl-plugin) with four skills: `/plugin marketplace add askcrawlhq/askcrawl-plugin` · 插件，装好直接问“AI 推不推荐我们” |
+| `seo` CLI / `seo` 命令行 | [askcrawl-seo-provider](https://github.com/askcrawlhq/askcrawl-seo-provider) ([npm](https://www.npmjs.com/package/@askcrawl/seo-provider)): `seo providers install @askcrawl/seo-provider` · 在 Claude Code、Codex 里用 `seo` 的，装上就能查豆包、DeepSeek、元宝、千问怎么说你 |
 | LangChain | [langchain-askcrawl](https://github.com/askcrawlhq/langchain-askcrawl) ([PyPI](https://pypi.org/project/langchain-askcrawl/)): an agent tool and a document loader · `pip install langchain-askcrawl` |
 | Dify | [Plugin in the Dify Marketplace](https://marketplace.dify.ai/plugin/askcrawl/askcrawl), with a [ready-made brand check workflow](https://github.com/askcrawlhq/dify-plugin-askcrawl) · Dify 市场里的插件，附一个现成的品牌检查工作流 |
 | OpenAI SDK | Base URL `https://api.askcrawl.com/v1` · [docs](https://www.askcrawl.com/docs/openai-compatible/) |
