@@ -1,8 +1,8 @@
 ## AskCrawl: real AI answers as JSON
 
-**Ask ChatGPT, Perplexity, Gemini, Google AI Overviews, Doubao (豆包), DeepSeek and more on their websites, mobile apps and official APIs (46 surfaces), and get the answer text, sources (`cited` vs `found`), searches, product cards, full-page screenshots (23 surfaces, 21 conditional), platform share links (19 surfaces) and 12-month SHA-256 evidence back as JSON, priced per answer.**
+**Ask ChatGPT, Perplexity, Gemini, Google AI Overviews, Doubao (豆包), DeepSeek and more on their websites, mobile apps and official APIs (43 surfaces), and get the answer text, sources (`cited` vs `found`), searches, product cards, full-page screenshots (23 surfaces, 21 conditional), platform share links (18 surfaces) and 12-month SHA-256 evidence back as JSON, priced per answer.**
 
-**在 ChatGPT、豆包、DeepSeek、元宝、千问、Kimi、文心、Perplexity 等 46 个平台的网页、手机 App 和官方接口里提问，拿回回答原文、引用来源（区分用进回答和只搜到）、检索词、商品卡、整屏截图（23 端，21 端支持提到才截）和平台官方分享链接（19 端），支持国内 31 省与最高 241 国出口，同一个 Key 同时提供社媒搜索与被引原文详情接口，按条付费。**
+**在 ChatGPT、豆包、DeepSeek、元宝、千问、Kimi、文心、Perplexity 等 43 个平台的网页、手机 App 和官方接口里提问，拿回回答原文、引用来源（区分用进回答和只搜到）、检索词、商品卡、整屏截图（23 端，21 端支持提到才截）和平台官方分享链接（18 端），支持国内 31 省与最高 241 国出口，同一个 Key 同时提供社媒搜索与被引原文详情接口，按条付费。**
 
 ```bash
 pip install askcrawl   # or: npm install askcrawl
@@ -37,7 +37,7 @@ Runs as it is, no account needed: the demo key returns saved real answers. 不�
 ### Platforms and prices / 平台和价格
 
 <!-- platforms:start -->
-46 platforms, basic-tier prices. "Used / found" means each source is marked as used in the answer or only found while searching.
+43 platforms, basic-tier prices. "Used / found" means each source is marked as used in the answer or only found while searching.
 
 | Platform | Asked through | Engine ID | Comes with | Per answer | Per 1,000 |
 |---|---|---|---|--:|--:|
@@ -48,11 +48,10 @@ Runs as it is, no account needed: the demo key returns saved real answers. 不�
 | Claude API with web search | official API | `claude.api` | sources (used / found), searches | `$0.0189` | `$18.90` |
 | Microsoft Copilot | website | `copilot.web` | sources (used / found) | `$0.00415` | `$4.15` |
 | Grok | website | `grok.web` | sources, searches | `$0.00435` | `$4.35` |
-| Meta AI | website | `meta_ai.web` | sources (used / found), searches, product cards, screenshot add-on (full tier) | `$0.00375` | `$3.75` |
+| Meta AI | website | `meta_ai.web` | sources (used / found), searches, product cards | `$0.00375` | `$3.75` |
 | Google AI Overviews | website | `google.ai_overview` | sources (used / found on the full tier) | `$0.0016` | `$1.60` |
 | Google AI Mode | website | `google.ai_mode` | sources (used / found), product cards, screenshot add-on | `$0.0031` | `$3.10` |
 | Bing Copilot Search | website | `bing.copilot_search` | sources (used / found on the full tier), screenshot add-on (full tier) | `$0.0013` | `$1.30` |
-| Naver AI Briefing | website | `naver.ai_briefing` | sources | `$0.0021` | `$2.10` |
 | Naver AI Tab | website | `naver.ai_tab` | sources (used / found) | `$0.0021` | `$2.10` |
 | Amazon Rufus / Alexa for Shopping | website | `amazon.assistant` | product cards | `$0.0113` | `$11.30` |
 | DeepSeek API | official API | `deepseek.api` | sources (used / found), searches | `$0.0064` | `$6.40` |
@@ -62,8 +61,7 @@ Runs as it is, no account needed: the demo key returns saved real answers. 不�
 | Tencent Yuanbao Web | website | `yuanbao.web` | sources (used / found), product cards, screenshot add-on | `$0.0191` | `$19.10` |
 | Qwen Web | website | `qwen.web` | sources, searches | `$0.00625` | `$6.25` |
 | Qwen Web (with screenshots) | website | `qwen.web_screenshot` | sources (used / found), searches, screenshot add-on | `$0.0191` | `$19.10` |
-| ERNIE (Wenxin) Web | website | `ernie.web` | sources | `$0.0021` | `$2.10` |
-| ERNIE (Wenxin) Web (with screenshots) | website | `ernie.web_screenshot` | sources, product cards, screenshot add-on | `$0.0191` | `$19.10` |
+| ERNIE (Wenxin) Web | website | `ernie.web_screenshot` | sources, product cards, screenshot add-on | `$0.0191` | `$19.10` |
 | Kimi Web | website | `kimi.web` | sources (used / found), searches, screenshot add-on | `$0.0191` | `$19.10` |
 | Zhipu GLM | website | `zhipu.web` | sources (used / found), searches | `$0.0634` | `$63.40` |
 | Metaso | website | `metaso.web` | sources (used / found), searches | `$0.0634` | `$63.40` |
@@ -75,7 +73,6 @@ Runs as it is, no account needed: the demo key returns saved real answers. 不�
 | Quark Chat | website | `quark.chat` | sources, searches, screenshot add-on | `$0.0191` | `$19.10` |
 | Weibo AI Search | website | `weibo.ai_search` | sources (used / found), screenshot add-on | `$0.0191` | `$19.10` |
 | Douyin AI Search | website | `douyin.ai_search` | searches (with thinking mode, `$0.0191` extra), screenshot add-on | `$0.0253` | `$25.30` |
-| Xiaohongshu Diandian | built into the platform | `xiaohongshu.diandian` | sources | `$0.1057` | `$105.70` |
 | Xiaohongshu Diandian Web | website | `xiaohongshu.diandian_web` | sources, screenshot add-on | `$0.2113` | `$211.30` |
 | Zhihu Zhida | built into the platform | `zhihu.zhida` | sources (used / found) | `$0.00765` | `$7.65` |
 | Doubao App | mobile app | `doubao.app` | sources (used / found), searches, product cards, screenshot add-on | `$0.0191` | `$19.10` |
@@ -92,7 +89,7 @@ Runs as it is, no account needed: the demo key returns saved real answers. 不�
 #### 中文
 
 <!-- platforms-zh:start -->
-目前开放 46 个入口。基础版单价，按美元结算；人民币是参考价，按 2026-12-22 的汇率 1 美元约 6.7 元折算。
+目前开放 43 个入口。基础版单价，按美元结算；人民币是参考价，按 2026-12-22 的汇率 1 美元约 6.7 元折算。
 
 | 平台 | 在哪提问 | 编号 | 带什么 | 每条 | 每千条 |
 |---|---|---|---|--:|--:|
@@ -108,8 +105,7 @@ Runs as it is, no account needed: the demo key returns saved real answers. 不�
 | 元宝网页 | 网页 | `yuanbao.web` | 来源（标出用没用）、商品卡、可加截图 | `$0.0191`（约 ¥0.128） | `$19.10`（约 ¥128） |
 | 千问网页 | 网页 | `qwen.web` | 来源、搜索词 | `$0.00625`（约 ¥0.042） | `$6.25`（约 ¥42） |
 | 千问网页（可截图） | 网页 | `qwen.web_screenshot` | 来源（标出用没用）、搜索词、可加截图 | `$0.0191`（约 ¥0.128） | `$19.10`（约 ¥128） |
-| 文心网页 | 网页 | `ernie.web` | 来源 | `$0.0021`（约 ¥0.014） | `$2.10`（约 ¥14） |
-| 文心网页（可截图） | 网页 | `ernie.web_screenshot` | 来源、商品卡、可加截图 | `$0.0191`（约 ¥0.128） | `$19.10`（约 ¥128） |
+| 文心网页 | 网页 | `ernie.web_screenshot` | 来源、商品卡、可加截图 | `$0.0191`（约 ¥0.128） | `$19.10`（约 ¥128） |
 | Kimi 网页 | 网页 | `kimi.web` | 来源（标出用没用）、搜索词、可加截图 | `$0.0191`（约 ¥0.128） | `$19.10`（约 ¥128） |
 | 智谱 | 网页 | `zhipu.web` | 来源（标出用没用）、搜索词 | `$0.0634`（约 ¥0.425） | `$63.40`（约 ¥425） |
 | 秘塔 | 网页 | `metaso.web` | 来源（标出用没用）、搜索词 | `$0.0634`（约 ¥0.425） | `$63.40`（约 ¥425） |
@@ -121,7 +117,6 @@ Runs as it is, no account needed: the demo key returns saved real answers. 不�
 | 夸克对话 | 网页 | `quark.chat` | 来源、搜索词、可加截图 | `$0.0191`（约 ¥0.128） | `$19.10`（约 ¥128） |
 | 微博智搜 | 网页 | `weibo.ai_search` | 来源（标出用没用）、可加截图 | `$0.0191`（约 ¥0.128） | `$19.10`（约 ¥128） |
 | 抖音 AI 搜 | 网页 | `douyin.ai_search` | 搜索词（要开深度思考，每条加 `$0.0191`）、可加截图 | `$0.0253`（约 ¥0.170） | `$25.30`（约 ¥170） |
-| 小红书点点 | 平台内嵌 | `xiaohongshu.diandian` | 来源 | `$0.1057`（约 ¥0.708） | `$105.70`（约 ¥708） |
 | 小红书点点（网页） | 网页 | `xiaohongshu.diandian_web` | 来源、可加截图 | `$0.2113`（约 ¥1.4） | `$211.30`（约 ¥1416） |
 | 知乎直答 | 平台内嵌 | `zhihu.zhida` | 来源（标出用没用） | `$0.00765`（约 ¥0.051） | `$7.65`（约 ¥51） |
 | 豆包 App | 手机 App | `doubao.app` | 来源（标出用没用）、搜索词、商品卡、可加截图 | `$0.0191`（约 ¥0.128） | `$19.10`（约 ¥128） |
@@ -144,7 +139,7 @@ Runs as it is, no account needed: the demo key returns saved real answers. 不�
 
 | | |
 |---|---|
-| [askcrawl](https://github.com/askcrawlhq/askcrawl) | How-to pages: one question per page, with code that runs, plus a page for each of the 46 platforms · 一问一页的教程和 46 个入口的用法 |
+| [askcrawl](https://github.com/askcrawlhq/askcrawl) | How-to pages: one question per page, with code that runs, plus a page for each of the 43 platforms · 一问一页的教程和 43 个入口的用法 |
 | [ai-visibility-tracker](https://github.com/askcrawlhq/ai-visibility-tracker) | Track your brand across AIs: one command, a report you can open offline, weekly runs on GitHub Actions. Also checks a report an agency gave you. `npx ai-visibility-tracker demo` · 自己搭 GEO 监测：一条命令出报告，每周自动跑，还能核对服务商给的报告 |
 | [geo-monitor](https://github.com/askcrawlhq/geo-monitor) | 开源的 GEO 监测系统：放进你的题，到豆包、DeepSeek、元宝、千问里问一遍，出中文报告；下周再跑，告诉你哪道题换了推荐对象 · Self-hosted monitoring for Chinese AI apps, with week-to-week changes |
 | [geo-tools-real-answers](https://github.com/askcrawlhq/geo-tools-real-answers) | Real app and website answers for Elmo, marmalade, GeoLook, Gego, ansvisor and GEOFlow: configs, patches and scripts · 已经在用这六个开源工具，照着做就能测豆包和 DeepSeek 的 App |
